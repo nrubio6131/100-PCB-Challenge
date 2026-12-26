@@ -1,0 +1,226 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f84f6642-9434-4a1b-9632-fa665a922ed0")
+	(paper "A4")
+	(title_block
+		(title "TITLE")
+		(date "2026-01-07")
+		(rev "1.0")
+		(company "Waterloo TI")
+		(comment 1 "### Designer ###")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 21.59 49.53)
+		(end 110.49 50.8)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid "3464276b-eebb-4f3e-85a3-8bce74c03cdb")
+	)
+	(rectangle
+		(start 152.4 49.53)
+		(end 266.7 50.8)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid "4e4202a6-cd20-447e-a4b6-430643e2fff0")
+	)
+	(rectangle
+		(start 151.13 105.41)
+		(end 265.43 138.43)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "59756170-6902-4c28-bb18-9c7c721fdc16")
+	)
+	(rectangle
+		(start 265.43 106.68)
+		(end 266.7 138.43)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid "6fc5263a-a2d2-4c7c-8ead-e0c9fcf20820")
+	)
+	(rectangle
+		(start 151.13 16.51)
+		(end 265.43 49.53)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "708487df-e247-479e-8c6e-0c505add4790")
+	)
+	(rectangle
+		(start 20.32 16.51)
+		(end 109.22 49.53)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "86af0983-625d-403b-87d4-54458fec88e5")
+	)
+	(rectangle
+		(start 109.22 17.78)
+		(end 110.49 49.53)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid "9cb26e8f-9959-454b-addc-0ad079f61aa6")
+	)
+	(rectangle
+		(start 152.4 138.43)
+		(end 266.7 139.7)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid "a6803278-2e3f-46dd-889d-0888040c1409")
+	)
+	(rectangle
+		(start 265.43 17.78)
+		(end 266.7 49.53)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid "c26708d1-b1cb-4d91-97d3-4ee0e08270df")
+	)
+	(text "• First version of the schematic"
+		(exclude_from_sim no)
+		(at 31.75 24.765 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "28013267-44b4-44a6-a41f-d0294040cb85")
+	)
+	(text "Changelog"
+		(exclude_from_sim no)
+		(at 21.59 19.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "4dd95f8c-0713-4c8d-9f2a-2c9cf5ab554b")
+	)
+	(text "Testpoints"
+		(exclude_from_sim no)
+		(at 152.4 19.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "983295fd-012c-419e-af9e-3c13308ed6f6")
+	)
+	(text "Additional components"
+		(exclude_from_sim no)
+		(at 152.4 108.585 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b439aeb3-c0cd-40f6-9c8c-c0ff0ddaec29")
+	)
+	(text "v1.0	2023-01-01	Initial version"
+		(exclude_from_sim no)
+		(at 21.59 23.495 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1087941-df47-4487-ab9f-c6a8808924e0")
+	)
+	(polyline
+		(pts
+			(xy 20.32 20.32) (xy 109.22 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07be0eaa-6998-4542-a080-09230f972779")
+	)
+	(polyline
+		(pts
+			(xy 151.13 20.32) (xy 265.43 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65b77daa-b853-4d3a-ae7b-bc2ce2772f3e")
+	)
+	(polyline
+		(pts
+			(xy 151.13 109.22) (xy 265.43 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b185ba5c-cd65-4155-bd87-053b14c16bef")
+	)
+)

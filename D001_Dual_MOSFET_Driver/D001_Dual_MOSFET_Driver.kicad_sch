@@ -1,0 +1,302 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "82952446-06aa-455b-a0e9-67f80bc2c42c")
+	(paper "A4")
+	(title_block
+		(title "TITLE")
+		(date "2026-01-07")
+		(rev "1.0")
+		(company "Waterloo TI")
+		(comment 1 "### Designer ###")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 22.86 193.04)
+		(end 69.85 194.31)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid "3daca48b-4cd8-418c-81a6-c4f38ad8c40b")
+	)
+	(rectangle
+		(start 68.58 167.64)
+		(end 69.85 193.04)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid "d3b81a45-f503-44b6-bae0-7ffe6231c610")
+	)
+	(rectangle
+		(start 21.59 166.37)
+		(end 68.58 193.04)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f2c4c929-25ad-427c-b5ea-9a1790d5c161")
+	)
+	(text "Released for manufacture at: NOT RELEASED"
+		(exclude_from_sim no)
+		(at 147.828 26.924 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.8)
+				(bold yes)
+				(color 194 194 194 1)
+			)
+		)
+		(uuid "00079785-40d0-461f-bf0f-ae29891066e9")
+	)
+	(text "BOTTOM"
+		(exclude_from_sim no)
+		(at 128.27 46.99 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid "1034f315-3dd5-4de1-a63d-a6156f2b9a7c")
+	)
+	(text "${REVISION}"
+		(exclude_from_sim no)
+		(at 147.955 22.225 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify bottom)
+		)
+		(uuid "594e8b34-fb4c-4dd7-9f18-e253c23041b6")
+	)
+	(text "• Placeholder"
+		(exclude_from_sim no)
+		(at 26.67 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6924bd52-e459-4c46-bf31-ededa267e499")
+	)
+	(text "TOP"
+		(exclude_from_sim no)
+		(at 45.72 46.99 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cc87958-91a9-4a34-9575-9b7c98cd0f51")
+	)
+	(text "${TITLE}"
+		(exclude_from_sim no)
+		(at 147.955 18.415 0)
+		(effects
+			(font
+				(size 4 4)
+				(bold yes)
+			)
+			(justify bottom)
+		)
+		(uuid "8e68ad91-3056-4bf4-a17d-8d68309c378e")
+	)
+	(text "Features"
+		(exclude_from_sim no)
+		(at 22.86 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c7f6d12-3fd0-44b7-b652-617bfebf746f")
+	)
+	(text "ISO"
+		(exclude_from_sim no)
+		(at 204.47 46.99 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe1d4268-43b1-429f-b60c-1805bb53c906")
+	)
+	(polyline
+		(pts
+			(xy 21.59 170.18) (xy 68.58 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03652bec-c3ba-404d-80b6-0b674a6df83b")
+	)
+	(sheet
+		(at -52.07 77.47)
+		(size 36.83 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "01a6b289-e4cd-489c-871f-0900c68f1587")
+		(property "Sheetname" "Main"
+			(at -52.07 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "main.kicad_sch"
+			(at -52.07 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "D001_Dual_MOSFET_Driver"
+				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at -52.07 41.91)
+		(size 38.1 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fa2a0e7f-d5d0-4fea-825d-2fce82d9d548")
+		(property "Sheetname" "Documentation"
+			(at -52.07 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "documentation.kicad_sch"
+			(at -52.07 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "D001_Dual_MOSFET_Driver"
+				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at -52.07 6.35)
+		(size 38.1 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fe8a5c32-ca8c-4ddc-b5b8-5404df5cc536")
+		(property "Sheetname" "Block diagram"
+			(at -52.07 5.6384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "blockdiagram.kicad_sch"
+			(at -52.07 31.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "D001_Dual_MOSFET_Driver"
+				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
