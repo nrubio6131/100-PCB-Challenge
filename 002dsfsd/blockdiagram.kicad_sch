@@ -1,0 +1,26 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a5d53350-e090-4666-afb8-6232f6d3806f")
+	(paper "A4")
+	(title_block
+		(title "TITLE")
+		(date "2026-01-07")
+		(rev "1.0")
+		(company "Waterloo TI")
+		(comment 1 "### Designer ###")
+	)
+	(lib_symbols)
+	(text "Block Diagram"
+		(exclude_from_sim no)
+		(at 129.54 19.685 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ea52cb4-92e2-4ba4-b070-6c7f6e717b13")
+	)
+)

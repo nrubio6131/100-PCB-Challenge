@@ -5,11 +5,11 @@
 	(uuid "a5d53350-e090-4666-afb8-6232f6d3806f")
 	(paper "A4")
 	(title_block
-		(title "TITLE")
-		(date "2026-01-07")
+		(title "D001_Dual_MOSFET_Driver")
+		(date "2026-12-26")
 		(rev "1.0")
-		(company "Waterloo TI")
-		(comment 1 "### Designer ###")
+		(company "Personal")
+		(comment 1 "Nicolas R.")
 	)
 	(lib_symbols)
 	(text "Block Diagram"

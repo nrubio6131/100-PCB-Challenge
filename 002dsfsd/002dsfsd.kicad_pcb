@@ -1,0 +1,454 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(title_block
+		(title "### TITLE ###")
+		(date "2026-01-07")
+		(rev "1.0")
+		(company "Waterloo TI")
+		(comment 1 "### Designer ###")
+	)
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+		(47 "User.5" user)
+		(49 "User.6" user)
+		(51 "User.7" user)
+		(53 "User.8" user)
+		(55 "User.9" user)
+	)
+	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+				(color "White")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(color "Green")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(color "Green")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+				(color "White")
+			)
+			(copper_finish "HAL lead-free")
+			(dielectric_constraints no)
+		)
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 0)
+			(scaleselection 1)
+			(outputdirectory "gerber/")
+		)
+	)
+		(footprint "WTI_Layer_Stackup:Layer_Stackup_Stair_for_2_Layers"
+		(layer "F.Cu")
+		(uuid "97d276e2-925c-4ff4-9f03-71da4291a4cd")
+		(at 62.1 67.6)
+		(property "Reference" "GFX1"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "efa13a19-3d0b-4ad7-ad18-54c8d222ff82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Layer_Stackup_Stair_for_2_Layers"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d56f138c-75d9-4fd3-a246-fbf145abbce2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4db2d1dd-6ab1-438e-8d22-2d6185bda7e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Layer stackup marking for a 2 layer board"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cd63db9-b81d-4b96-8a83-e5637faf2996")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(sheetname "/Main/")
+		(sheetfile "main.kicad_sch")
+		(solder_mask_margin 0.2)
+		(solder_paste_margin 0.2)
+		(solder_paste_margin_ratio 0.002)
+		(clearance 0.2)
+		(zone_connect 0)
+		(attr exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.25 -0.75)
+			(end 2.25 -0.75)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Cu")
+			(uuid "ebd72b1c-5ca1-4168-ada8-229c6ab1c531")
+		)
+		(fp_line
+			(start -2.25 0.75)
+			(end -2.25 -0.75)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Cu")
+			(uuid "6e988f9a-4d1c-4d9e-8f6f-8fc7943c7d9d")
+		)
+		(fp_line
+			(start 2.25 -0.75)
+			(end 2.25 0.75)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Cu")
+			(uuid "e117aefb-9f1e-4f9c-83ef-1aabb2ef1ded")
+		)
+		(fp_line
+			(start 2.25 0.75)
+			(end -2.25 0.75)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Cu")
+			(uuid "9cedae3a-7ff2-45fb-854b-df44de390dee")
+		)
+		(fp_line
+			(start -2.25 -0.75)
+			(end 2.25 -0.75)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "B.Cu")
+			(uuid "d6a2c7f4-bc32-4714-bd8b-230d170ed595")
+		)
+		(fp_line
+			(start -2.25 0.75)
+			(end -2.25 -0.75)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "B.Cu")
+			(uuid "e104e811-18cc-40dd-b20a-57a6b9d867d8")
+		)
+		(fp_line
+			(start 2.25 -0.75)
+			(end 2.25 0.75)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "B.Cu")
+			(uuid "eb41c28a-48dc-437b-96d3-b5d636207552")
+		)
+		(fp_line
+			(start 2.25 0.75)
+			(end -2.25 0.75)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "B.Cu")
+			(uuid "4c0c532e-78ba-4968-9e1a-279a02b2ad3c")
+		)
+		(fp_line
+			(start -2.5 -1)
+			(end 2.5 -1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "5558c4ee-df4b-44c2-b046-b6606debf248")
+		)
+		(fp_line
+			(start -2.5 1)
+			(end -2.5 -1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "baddf17f-8603-42f0-ad42-84dcf869f991")
+		)
+		(fp_line
+			(start 2.5 -1)
+			(end 2.5 1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "fbea834d-da39-4c4d-b344-0a5307ae5947")
+		)
+		(fp_line
+			(start 2.5 1)
+			(end -2.5 1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "3243d51f-3381-46a8-84ca-f37455744bff")
+		)
+		(fp_line
+			(start -2.5 -1)
+			(end 2.5 -1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "857a758a-0c1e-4a5f-81d8-f0c2b2d74057")
+		)
+		(fp_line
+			(start -2.5 1)
+			(end -2.5 -1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "afac5b0a-909d-4e7f-a30d-5396643849eb")
+		)
+		(fp_line
+			(start 2.5 -1)
+			(end 2.5 1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7942cc41-586d-4638-8bd7-59cddd0b3df3")
+		)
+		(fp_line
+			(start 2.5 1)
+			(end -2.5 1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "997343d5-7223-4584-9340-90b74333a5c8")
+		)
+		(fp_text user "TOP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(uuid "3f5e5fbc-4f01-4cf3-a4c1-51c1aa6feaa2")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "BOTTOM"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Cu")
+			(uuid "53cb3ad6-9c50-4045-bd24-c07a8324d51d")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.175)
+				)
+				(justify mirror)
+			)
+		)
+		(zone
+			(layers "F.Cu" "B.Cu")
+			(uuid "052469d2-299c-4a83-809e-a5eb640725ce")
+			(hatch edge 0.508)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.254)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints not_allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.508)
+				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 64.45 68.35) (xy 59.75 68.35) (xy 59.75 66.75) (xy 64.45 66.75)
+				)
+			)
+		)
+		(group ""
+			(uuid "97f52fd0-e8e5-40ce-9144-8ede77dac256")
+			(members "052469d2-299c-4a83-809e-a5eb640725ce" "3243d51f-3381-46a8-84ca-f37455744bff"
+				"3f5e5fbc-4f01-4cf3-a4c1-51c1aa6feaa2" "4c0c532e-78ba-4968-9e1a-279a02b2ad3c"
+				"53cb3ad6-9c50-4045-bd24-c07a8324d51d" "5558c4ee-df4b-44c2-b046-b6606debf248"
+				"6e988f9a-4d1c-4d9e-8f6f-8fc7943c7d9d" "7942cc41-586d-4638-8bd7-59cddd0b3df3"
+				"857a758a-0c1e-4a5f-81d8-f0c2b2d74057" "997343d5-7223-4584-9340-90b74333a5c8"
+				"9cedae3a-7ff2-45fb-854b-df44de390dee" "afac5b0a-909d-4e7f-a30d-5396643849eb"
+				"baddf17f-8603-42f0-ad42-84dcf869f991" "d6a2c7f4-bc32-4714-bd8b-230d170ed595"
+				"e104e811-18cc-40dd-b20a-57a6b9d867d8" "e117aefb-9f1e-4f9c-83ef-1aabb2ef1ded"
+				"eb41c28a-48dc-437b-96d3-b5d636207552" "ebd72b1c-5ca1-4168-ada8-229c6ab1c531"
+				"fbea834d-da39-4c4d-b344-0a5307ae5947"
+			)
+		)
+		(embedded_fonts no)
+	)
+	(gr_text "${TITLE}\n${COMMENT1} - WTI\n${ISSUE_DATE} v${REVISION}"
+		(at 31.9 24.4 0)
+		(layer "F.SilkS")
+		(uuid "ee832fd2-81f8-41c2-bee3-c8f419f67bc4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
+	)
+	(embedded_fonts no)
+)

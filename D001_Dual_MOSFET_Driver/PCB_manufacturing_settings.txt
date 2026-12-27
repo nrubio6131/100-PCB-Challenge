@@ -1,0 +1,26 @@
+PCB MANUFACTURING SETTINGS
+
+Project: [REVIEW]
+PCB revision: [REVIEW]
+
+BOARD SPECIFICATION
+Copper layer count: [REVIEW]
+Base material / dielectric: [REVIEW]
+Nominal finished board thickness: [REVIEW] mm
+Copper thickness: [REVIEW; state outer and inner layers separately if applicable, and specify starting or finished copper]
+Surface finish: [REVIEW]
+Solder mask color and sides: [REVIEW]
+Silkscreen color and sides: [REVIEW]
+
+SPECIAL FABRICATION REQUIREMENTS
+Controlled impedance: [REVIEW; enter None if not required]
+Board edge plating / castellations: [REVIEW; enter None if not required]
+Via filling, capping, or other via treatment: [REVIEW; enter None if not required]
+Panelization: [REVIEW; enter Manufacturer standard if there is no required panel design]
+Special tolerances or acceptance criteria: [REVIEW; enter None if not required]
+Other fabrication instructions: [REVIEW; enter None if not required]
+
+RELEASE CHECK
+Confirm that this document agrees with KiCad Board Setup, the Gerbers, and the drill files.
+Replace every [REVIEW...] entry before releasing the production package.
+The Gerber and drill files define the board geometry; this document records the required fabrication specifications.

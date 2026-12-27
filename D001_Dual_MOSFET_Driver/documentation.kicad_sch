@@ -5,11 +5,11 @@
 	(uuid "f84f6642-9434-4a1b-9632-fa665a922ed0")
 	(paper "A4")
 	(title_block
-		(title "TITLE")
-		(date "2026-01-07")
+		(title "D001_Dual_MOSFET_Driver")
+		(date "2026-12-26")
 		(rev "1.0")
-		(company "Waterloo TI")
-		(comment 1 "### Designer ###")
+		(company "Personal")
+		(comment 1 "Nicolas R.")
 	)
 	(lib_symbols)
 	(rectangle
@@ -182,7 +182,7 @@
 		)
 		(uuid "b439aeb3-c0cd-40f6-9c8c-c0ff0ddaec29")
 	)
-	(text "v1.0	2023-01-01	Initial version"
+	(text "v1.0	2026-12-26	Initial version"
 		(exclude_from_sim no)
 		(at 21.59 23.495 0)
 		(effects

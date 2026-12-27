@@ -1,0 +1,463 @@
+{
+  "jobs": [
+    {
+      "description": "Schematic PDF",
+      "id": "0131f8eb-0f18-4008-8ece-77aeed59700d",
+      "settings": {
+        "description": "",
+        "output_dir": "01_DOC/01_SCH",
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "format": "pdf"
+      },
+      "type": "sch_export_plot_pdf"
+    },
+    {
+      "description": "PCB STEP model",
+      "id": "2a36c89f-4b3b-4a45-9890-a226621cf95b",
+      "settings": {
+        "description": "",
+        "format": "step",
+        "output_filename": "01_DOC/02_CAD/D001_Dual_MOSFET_Driver.step",
+        "export_components": true,
+        "export_board_body": true,
+        "overwrite": true,
+        "subst_models": true
+      },
+      "type": "pcb_export_3d"
+    },
+    {
+      "description": "Gerbers",
+      "id": "fda1e452-74db-4270-91c7-3948c24d64b2",
+      "settings": {
+        "description": "",
+        "output_filename": "02_Manufacture/01_gerber/",
+        "layers": [
+          "F.Cu",
+          "B.Cu",
+          "F.Paste",
+          "B.Paste",
+          "F.SilkS",
+          "B.SilkS",
+          "F.Mask",
+          "B.Mask",
+          "Edge.Cuts"
+        ],
+        "create_gerber_job_file": true,
+        "use_x2_format": true,
+        "plot_drawing_sheet": false
+      },
+      "type": "pcb_export_gerbers"
+    },
+    {
+      "description": "Drill files and map",
+      "id": "b0b98ffc-92f4-458d-94e8-349a0a520874",
+      "settings": {
+        "description": "",
+        "output_dir": "02_Manufacture/01_gerber",
+        "format": "excellon",
+        "generate_map": true,
+        "map_format": "gerberx2",
+        "units": "mm",
+        "excellon.combine_pth_npth": false
+      },
+      "type": "pcb_export_drill"
+    },
+    {
+      "description": "Pick and place",
+      "id": "10777927-d21a-458f-9308-b66982e02c0c",
+      "settings": {
+        "description": "",
+        "output_filename": "02_Manufacture/02_pnp/positions.pos",
+        "format": "ascii",
+        "side": "both"
+      },
+      "type": "pcb_export_pos"
+    },
+    {
+      "description": "Grouped manufacturing BOM",
+      "id": "b2d16399-a539-4664-8be2-233b6ceed050",
+      "settings": {
+        "description": "",
+        "output_filename": "02_Manufacture/03_BOM/bom_grouped.csv",
+        "field_delimiter": ",",
+        "fields_ordered": [
+          "Reference",
+          "${QUANTITY}",
+          "Value",
+          "Footprint",
+          "Datasheet",
+          "Description",
+          "manufacturer",
+          "mpn",
+          "digikey#",
+          "mouser#",
+          "lcsc#",
+          "tolerance",
+          "voltage",
+          "power",
+          "dielectric",
+          "RoHS_directive",
+          "RoHS_declaration"
+        ],
+        "fields_group_by": [
+          "Footprint",
+          "manufacturer",
+          "mpn",
+          "digikey#",
+          "mouser#",
+          "lcsc#"
+        ],
+        "fields_labels": [
+          "Reference",
+          "Qty",
+          "Value",
+          "Footprint",
+          "Datasheet",
+          "Description",
+          "Manufacturer",
+          "MPN",
+          "DigiKey",
+          "Mouser",
+          "LCSC",
+          "Tolerance",
+          "Voltage",
+          "Power",
+          "Dielectric",
+          "RoHS Directive",
+          "RoHS Declaration"
+        ],
+        "ref_delimiter": "; ",
+        "ref_range_delimiter": "",
+        "string_delimiter": "\""
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "Top assembly PDF",
+      "id": "dea391c0-a0ca-43fe-be87-9e5b730773f7",
+      "settings": {
+        "description": "",
+        "output_filename": "02_Manufacture/04_manual_placement/top.pdf",
+        "layers": [
+          "F.Fab",
+          "F.SilkS",
+          "Edge.Cuts"
+        ],
+        "scale": 0.0,
+        "black_and_white": true,
+        "plot_ref_des": true,
+        "plot_footprint_values": false,
+        "plot_drawing_sheet": false,
+        "mirror": false
+      },
+      "type": "pcb_export_pdf"
+    },
+    {
+      "description": "Bottom assembly PDF",
+      "id": "0a59ca37-e00c-4810-8887-334f2bc98a14",
+      "settings": {
+        "description": "",
+        "output_filename": "02_Manufacture/04_manual_placement/bottom.pdf",
+        "layers": [
+          "B.Fab",
+          "B.SilkS",
+          "Edge.Cuts"
+        ],
+        "scale": 0.0,
+        "black_and_white": true,
+        "plot_ref_des": true,
+        "plot_footprint_values": false,
+        "plot_drawing_sheet": false,
+        "mirror": true
+      },
+      "type": "pcb_export_pdf"
+    },
+    {
+      "description": "Pick and place CSV",
+      "id": "42981f02-450e-445b-a48b-1b5c42112884",
+      "settings": {
+        "description": "",
+        "output_filename": "02_Manufacture/02_pnp/positions.csv",
+        "format": "csv",
+        "side": "both"
+      },
+      "type": "pcb_export_pos"
+    },
+    {
+      "description": "Top perspective render",
+      "id": "4fb30373-78b8-4146-8877-dd4454c36d1b",
+      "settings": {
+        "description": "",
+        "output_filename": "01_DOC/04_render/top.png",
+        "format": "png",
+        "side": "top",
+        "width": 1600,
+        "height": 1200,
+        "quality": "basic",
+        "perspective": true,
+        "floor": false,
+        "rotation_x": 0.0,
+        "rotation_y": 0.0,
+        "rotation_z": 0.0,
+        "bg_style": "transparent"
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Top orthographic render",
+      "id": "1b4909fc-07f3-4c50-96eb-0bbd1ce415ca",
+      "settings": {
+        "description": "",
+        "output_filename": "01_DOC/04_render/top_ortho.png",
+        "format": "png",
+        "side": "top",
+        "width": 1600,
+        "height": 1200,
+        "quality": "basic",
+        "perspective": false,
+        "floor": false,
+        "rotation_x": 0.0,
+        "rotation_y": 0.0,
+        "rotation_z": 0.0,
+        "bg_style": "transparent"
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Top isometric render",
+      "id": "835269a3-e75c-4cf9-aff8-985789ce5559",
+      "settings": {
+        "description": "",
+        "output_filename": "01_DOC/04_render/top_iso.png",
+        "format": "png",
+        "side": "top",
+        "width": 1600,
+        "height": 1200,
+        "quality": "basic",
+        "perspective": false,
+        "floor": false,
+        "rotation_x": -45.0,
+        "rotation_y": 0.0,
+        "rotation_z": 45.0,
+        "bg_style": "transparent"
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Top high quality isometric render",
+      "id": "95e60ca9-a07c-41ac-a44a-7eb76c66c687",
+      "settings": {
+        "description": "",
+        "output_filename": "01_DOC/04_render/top_iso_render.png",
+        "format": "png",
+        "side": "top",
+        "width": 1600,
+        "height": 1200,
+        "quality": "high",
+        "perspective": true,
+        "floor": true,
+        "rotation_x": -45.0,
+        "rotation_y": 0.0,
+        "rotation_z": 45.0,
+        "bg_style": "opaque"
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Bottom perspective render",
+      "id": "61b69efe-0e21-4470-a16d-b3eb245e0eac",
+      "settings": {
+        "description": "",
+        "output_filename": "01_DOC/04_render/bottom.png",
+        "format": "png",
+        "side": "bottom",
+        "width": 1600,
+        "height": 1200,
+        "quality": "basic",
+        "perspective": true,
+        "floor": false,
+        "rotation_x": 0.0,
+        "rotation_y": 0.0,
+        "rotation_z": 0.0,
+        "bg_style": "transparent"
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Bottom orthographic render",
+      "id": "48a925ec-95b5-4379-8345-2fe4e37e404e",
+      "settings": {
+        "description": "",
+        "output_filename": "01_DOC/04_render/bottom_ortho.png",
+        "format": "png",
+        "side": "bottom",
+        "width": 1600,
+        "height": 1200,
+        "quality": "basic",
+        "perspective": false,
+        "floor": false,
+        "rotation_x": 0.0,
+        "rotation_y": 0.0,
+        "rotation_z": 0.0,
+        "bg_style": "transparent"
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Bottom isometric render",
+      "id": "33ef0eb7-2edb-47ab-ac60-9601cad5520a",
+      "settings": {
+        "description": "",
+        "output_filename": "01_DOC/04_render/bottom_iso.png",
+        "format": "png",
+        "side": "bottom",
+        "width": 1600,
+        "height": 1200,
+        "quality": "basic",
+        "perspective": false,
+        "floor": false,
+        "rotation_x": -45.0,
+        "rotation_y": 0.0,
+        "rotation_z": 45.0,
+        "bg_style": "transparent"
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Bottom high quality isometric render",
+      "id": "04b40283-537f-4719-86a6-1457305b8c45",
+      "settings": {
+        "description": "",
+        "output_filename": "01_DOC/04_render/bottom_iso_render.png",
+        "format": "png",
+        "side": "bottom",
+        "width": 1600,
+        "height": 1200,
+        "quality": "high",
+        "perspective": true,
+        "floor": true,
+        "rotation_x": -45.0,
+        "rotation_y": 0.0,
+        "rotation_z": 45.0,
+        "bg_style": "opaque"
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "BOM only CSV",
+      "id": "4f733df3-582d-4761-84a3-185220318612",
+      "settings": {
+        "description": "",
+        "output_filename": "bom.csv",
+        "field_delimiter": ",",
+        "fields_ordered": [
+          "Reference",
+          "${QUANTITY}",
+          "Value",
+          "Footprint",
+          "Datasheet",
+          "Description",
+          "manufacturer",
+          "mpn",
+          "digikey#",
+          "mouser#",
+          "lcsc#",
+          "tolerance",
+          "voltage",
+          "power",
+          "dielectric",
+          "RoHS_directive",
+          "RoHS_declaration"
+        ],
+        "fields_group_by": [
+          "Footprint",
+          "manufacturer",
+          "mpn",
+          "digikey#",
+          "mouser#",
+          "lcsc#"
+        ],
+        "fields_labels": [
+          "Reference",
+          "Qty",
+          "Value",
+          "Footprint",
+          "Datasheet",
+          "Description",
+          "Manufacturer",
+          "MPN",
+          "DigiKey",
+          "Mouser",
+          "LCSC",
+          "Tolerance",
+          "Voltage",
+          "Power",
+          "Dielectric",
+          "RoHS Directive",
+          "RoHS Declaration"
+        ],
+        "ref_delimiter": "; ",
+        "ref_range_delimiter": "",
+        "string_delimiter": "\""
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "Add project prefix to BOM references",
+      "id": "c9326b93-7048-4f59-a831-10a572d1e593",
+      "settings": {
+        "command": "\"%ProgramFiles%\\KiCad\\10.0\\bin\\python.exe\" \"${KIPRJMOD}/format_bom.py\" \"${JOBSET_OUTPUT_WORK_PATH}/bom.csv\" \"${KIPRJMOD}/${PROJECTNAME}.kicad_pro\"",
+        "description": "",
+        "ignore_exit_code": false,
+        "output_filename": "",
+        "record_output": false
+      },
+      "type": "special_execute"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "Datapack",
+      "id": "8bddb08a-27a0-4228-8d10-3520a9570027",
+      "only": [
+        "0131f8eb-0f18-4008-8ece-77aeed59700d",
+        "2a36c89f-4b3b-4a45-9890-a226621cf95b",
+        "fda1e452-74db-4270-91c7-3948c24d64b2",
+        "b0b98ffc-92f4-458d-94e8-349a0a520874",
+        "10777927-d21a-458f-9308-b66982e02c0c",
+        "b2d16399-a539-4664-8be2-233b6ceed050",
+        "dea391c0-a0ca-43fe-be87-9e5b730773f7",
+        "0a59ca37-e00c-4810-8887-334f2bc98a14",
+        "42981f02-450e-445b-a48b-1b5c42112884",
+        "4fb30373-78b8-4146-8877-dd4454c36d1b",
+        "1b4909fc-07f3-4c50-96eb-0bbd1ce415ca",
+        "835269a3-e75c-4cf9-aff8-985789ce5559",
+        "95e60ca9-a07c-41ac-a44a-7eb76c66c687",
+        "61b69efe-0e21-4470-a16d-b3eb245e0eac",
+        "48a925ec-95b5-4379-8345-2fe4e37e404e",
+        "33ef0eb7-2edb-47ab-ac60-9601cad5520a",
+        "04b40283-537f-4719-86a6-1457305b8c45"
+      ],
+      "settings": {
+        "output_path": "datapack_work"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "BOM only",
+      "id": "3b117c0b-b5f8-4ee6-8300-f8f4796318f9",
+      "only": [
+        "4f733df3-582d-4761-84a3-185220318612",
+        "c9326b93-7048-4f59-a831-10a572d1e593"
+      ],
+      "settings": {
+        "output_path": "BOM_only"
+      },
+      "type": "folder"
+    }
+  ]
+}
