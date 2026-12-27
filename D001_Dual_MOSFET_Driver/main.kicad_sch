@@ -1001,6 +1001,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "!L_Mounting_holes:MountingHole_2.2mm_M2"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_2.2mm_M2"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "!L_Mounting_holes:MountingHole_2.2mm_M2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "M2 mounting hole, 2.2 mm non-plated drill, no electrical connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "!L_Mounting_holes:MountingHole_2.2mm_M2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_2.2mm_M2_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "!L_Resistors_0603_DB:10k_1%_0603"
 			(pin_numbers
 				(hide yes)
@@ -1966,7 +2065,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(property "ki_fp_filters" "LOCAL_diodes:DO-214AC_(SMA)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5801,7 +5900,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33ddb1be-05b1-4a68-9c06-88bbb267e1e9")
-		(property "Reference" "LED2"
+		(property "Reference" "D5"
 			(at 237.49 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5900,7 +5999,7 @@
 		(instances
 			(project "D001_Dual_MOSFET_Driver"
 				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
-					(reference "LED2")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -6042,17 +6141,6 @@
 			)
 		)
 		(property "Description" "A through hole testpoint. External diameter: 1.9mm, Hole diameter: 0.7mm"
-			(at 228.6 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 228.6 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6291,6 +6379,158 @@
 		)
 	)
 	(symbol
+		(lib_id "!L_Mounting_holes:MountingHole_2.2mm_M2")
+		(at 66.04 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d001a7e-500b-4799-99ba-3ba48e5b88a1")
+		(property "Reference" "H1"
+			(at 68.58 191.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 68.58 194.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "!L_Mounting_holes:MountingHole_2.2mm_M2"
+			(at 66.04 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "M2 mounting hole, 2.2 mm non-plated drill, no electrical connection"
+			(at 66.04 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "D001_Dual_MOSFET_Driver"
+				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "!L_Mounting_holes:MountingHole_2.2mm_M2")
+		(at 66.04 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51af2f6b-f113-4de8-af07-0a83563801d6")
+		(property "Reference" "H2"
+			(at 68.58 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 68.58 189.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "!L_Mounting_holes:MountingHole_2.2mm_M2"
+			(at 66.04 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "M2 mounting hole, 2.2 mm non-plated drill, no electrical connection"
+			(at 66.04 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "D001_Dual_MOSFET_Driver"
+				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LOCAL_diodes:LSM0805452V")
 		(at 167.64 67.31 90)
 		(unit 1)
@@ -6301,7 +6541,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "541212c7-12e8-4fd2-9ee8-65cb4cf884a1")
-		(property "Reference" "LED3"
+		(property "Reference" "D1"
 			(at 158.75 56.896 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6391,6 +6631,72 @@
 				)
 			)
 		)
+		(property "mouser#" ""
+			(at 167.64 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc#" ""
+			(at 167.64 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "otempL" ""
+			(at 167.64 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "otempH" ""
+			(at 167.64 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS_directive" ""
+			(at 167.64 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS_declaration" ""
+			(at 167.64 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e5b3d911-5301-4aba-8a02-8bd82f25d322")
 		)
@@ -6400,7 +6706,7 @@
 		(instances
 			(project "D001_Dual_MOSFET_Driver"
 				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
-					(reference "LED3")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -6542,17 +6848,6 @@
 			)
 		)
 		(property "Description" "A through hole testpoint. External diameter: 1.9mm, Hole diameter: 0.7mm"
-			(at 243.84 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 243.84 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6846,17 +7141,6 @@
 			)
 		)
 		(property "Description" "A through hole testpoint. External diameter: 1.9mm, Hole diameter: 0.7mm"
-			(at 220.98 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 220.98 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7239,8 +7523,54 @@
 				)
 			)
 		)
-		(property "Sim.Enable" "0"
-			(at 251.46 44.45 0)
+		(pin "1"
+			(uuid "a413ee2f-a9a8-436c-9cb5-5665b54c49c9")
+		)
+		(instances
+			(project "D001_Dual_MOSFET_Driver"
+				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "!L_Mounting_holes:MountingHole_2.2mm_M2")
+		(at 66.04 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "95b69455-7912-4898-b9ff-a0273892aa71")
+		(property "Reference" "H3"
+			(at 68.58 181.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 68.58 184.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "!L_Mounting_holes:MountingHole_2.2mm_M2"
+			(at 66.04 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7250,13 +7580,32 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "a413ee2f-a9a8-436c-9cb5-5665b54c49c9")
+		(property "Datasheet" ""
+			(at 66.04 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "M2 mounting hole, 2.2 mm non-plated drill, no electrical connection"
+			(at 66.04 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(instances
 			(project "D001_Dual_MOSFET_Driver"
 				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
-					(reference "TP5")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -7352,17 +7701,6 @@
 			)
 		)
 		(property "digikey#" "4518-AO3400ACT-ND"
-			(at 214.63 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 214.63 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7550,7 +7888,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a50b9678-f715-4e6d-8506-21636511a165")
-		(property "Reference" "LED1"
+		(property "Reference" "D2"
 			(at 186.69 108.966 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7715,7 +8053,7 @@
 		(instances
 			(project "D001_Dual_MOSFET_Driver"
 				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
-					(reference "LED1")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -8884,17 +9222,6 @@
 				)
 			)
 		)
-		(property "Sim.Enable" "0"
-			(at 265.43 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "4ef0cbbb-fde8-4e3c-9949-3bdd910820dd")
 		)
@@ -8970,17 +9297,6 @@
 			)
 		)
 		(property "Description" "A through hole testpoint. External diameter: 1.9mm, Hole diameter: 0.7mm"
-			(at 236.22 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 236.22 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9397,6 +9713,82 @@
 			(project "D001_Dual_MOSFET_Driver"
 				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
 					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "!L_Mounting_holes:MountingHole_2.2mm_M2")
+		(at 66.04 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f76f2402-c038-4f81-878c-b87e4d521b17")
+		(property "Reference" "H4"
+			(at 68.58 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 68.58 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "!L_Mounting_holes:MountingHole_2.2mm_M2"
+			(at 66.04 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "M2 mounting hole, 2.2 mm non-plated drill, no electrical connection"
+			(at 66.04 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "D001_Dual_MOSFET_Driver"
+				(path "/82952446-06aa-455b-a0e9-67f80bc2c42c/01a6b289-e4cd-489c-871f-0900c68f1587"
+					(reference "H4")
 					(unit 1)
 				)
 			)
