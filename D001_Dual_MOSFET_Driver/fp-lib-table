@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "WTI_Layer_Stackup")(type "KiCad")(uri "${KIPRJMOD}/Libraries/WTI_Layer_Stackup.pretty")(options "")(descr "Project local two layer stackup footprint"))
+)
